@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shurooq-alshams.asad-pro.workers.dev/sitemap.xml

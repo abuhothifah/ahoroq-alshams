@@ -1,0 +1,165 @@
+{
+  "brand": {
+    "nameAr": "مؤسسة شروق الشمس",
+    "subtitleAr": "للزجاج والسكريت",
+    "nameEn": "Shurooq Al-Shams Establishment",
+    "subtitleEn": "For Glass & Tempered Glass",
+    "cityAr": "الصناعية الأولى، الرياض، المملكة العربية السعودية",
+    "cityEn": "1st Industrial City, Riyadh, Saudi Arabia",
+    "domain": "https://shurooq-alshams.asad-pro.workers.dev"
+  },
+  "contact": {
+    "whatsappNumber": "966578773958",
+    "phoneDisplay": "+966 57 877 3958",
+    "email": "mwsshshrwqalshmsllzjajalskryt@gmail.com",
+    "googleMapsUrl": "https://maps.google.com/?q=24.645056,46.737250",
+    "addressAr": "الصناعية الأولى، الرياض، المملكة العربية السعودية",
+    "addressEn": "1st Industrial City, Riyadh, Kingdom of Saudi Arabia",
+    "workingHoursAr": "24 ساعة على مدار الأسبوع",
+    "workingHoursEn": "24 Hours / 7 Days a Week",
+    "social": {
+      "instagram": "",
+      "x": "",
+      "tiktok": "",
+      "snapchat": ""
+    }
+  },
+  "services": [
+    {
+      "id": "showroom-fronts",
+      "vectorKey": "storefront",
+      "titleAr": "واجهات المحلات والمعارض",
+      "titleEn": "Commercial Shopfronts & Showrooms",
+      "descAr": "تصميم وتنفيذ واجهات المحلات التجارية والمعارض بزجاج السكريت المقسى لإطلالة واضحة وعصرية.",
+      "descEn": "Design and installation of commercial shopfronts and showrooms using tempered glass for clear, modern visibility."
+    },
+    {
+      "id": "spider-facades",
+      "vectorKey": "spider",
+      "titleAr": "واجهات المباني بنظام السبايدر",
+      "titleEn": "Spider Glass Facades",
+      "descAr": "تنفيذ الواجهات الزجاجية المرتفعة للمباني والمجمعات باستخدام مثبتات السبايدر من الستانلس ستيل.",
+      "descEn": "High-rise and commercial building facades engineered with stainless steel spider fittings."
+    },
+    {
+      "id": "panoramic-glass",
+      "vectorKey": "panoramic",
+      "titleAr": "واجهات السكريت البانورامية",
+      "titleEn": "Panoramic Tempered Glass",
+      "descAr": "ألواح زجاجية ممتدة بدون فواصل بصرية تمنح المساحات التجارية اتساعاً وإضاءة طبيعية.",
+      "descEn": "Seamless panoramic tempered glass panels delivering open visibility and natural light."
+    },
+    {
+      "id": "aluminum-frames",
+      "vectorKey": "aluminum",
+      "titleAr": "أبواب ومداخل الألمنيوم والزجاج",
+      "titleEn": "Aluminum & Glass Entrances",
+      "descAr": "مداخل وأبواب زجاجية بإطارات ألمنيوم متينة بألوان وتشطيبات متعددة تناسب الهوية المعمارية.",
+      "descEn": "Durable aluminum-framed glass doors and entrances in custom finishes matching your architecture."
+    },
+    {
+      "id": "sliding-security",
+      "vectorKey": "luxury-shop",
+      "titleAr": "واجهات السكريت السحاب والمفصلات",
+      "titleEn": "Sliding & Hinged Tempered Fronts",
+      "descAr": "أنظمة أبواب سكريت سحاب ومفصلات وإكسسوارات ستانلس ستيل عالية الاعتمادية للمتاجر والمكاتب.",
+      "descEn": "Reliable sliding and hinged tempered glass door systems with stainless steel hardware."
+    },
+    {
+      "id": "hydraulic-doors",
+      "vectorKey": "open-front",
+      "titleAr": "الأبواب الزجاجية الهيدروليكية",
+      "titleEn": "Hydraulic Glass Doors",
+      "descAr": "تركيب ألواح الزجاج المقسى مع ماكينات أرضية هيدروليكية لحركة فتح وإغلاق سلسة وآمنة.",
+      "descEn": "Tempered glass doors fitted with floor-spring hydraulic closers for smooth, controlled operation."
+    },
+    {
+      "id": "shower-cabins",
+      "vectorKey": "shower",
+      "titleAr": "كبائن وقواطع الشاور الزجاجية",
+      "titleEn": "Glass Shower Enclosures",
+      "descAr": "تنفيذ كبائن وقواطع الشاور بزجاج السكريت وإطارات عصرية مع عزل مائي محكم.",
+      "descEn": "Custom tempered glass shower cabins and partitions with modern framing and tight water sealing."
+    },
+    {
+      "id": "architectural-canopy",
+      "vectorKey": "canopy",
+      "titleAr": "المداخل المعمارية والقواطع الداخلية",
+      "titleEn": "Architectural Entrances & Partitions",
+      "descAr": "حلول مداخل زجاجية فاخرة وقواطع مكتبية ومرايا ديكورية مصممة حسب المقاسات المطلوبة.",
+      "descEn": "Bespoke architectural glass entrances, office partitions, and decorative mirrors tailored to your space."
+    }
+  ],
+  "portfolio": [
+    {
+      "id": "work-1",
+      "image": "/assets/portfolio/panoramic-shopfront.webp",
+      "categoryAr": "واجهات محلات",
+      "categoryEn": "Shopfronts",
+      "titleAr": "واجهة تجارية بزجاج سكريت بانورامي",
+      "titleEn": "Panoramic Tempered Glass Shopfront",
+      "descAr": "تنفيذ واجهة محل تجاري في الرياض بألواح سكريت شفافة تمنح رؤية واضحة للداخل.",
+      "descEn": "Commercial shopfront in Riyadh installed with clear tempered glass panels for unobstructed visibility."
+    },
+    {
+      "id": "work-2",
+      "image": "/assets/portfolio/spider-facade.webp",
+      "categoryAr": "واجهات مباني",
+      "categoryEn": "Building Facades",
+      "titleAr": "واجهة مبنى مرتفعة بنظام السبايدر",
+      "titleEn": "High-Rise Spider Glass Facade",
+      "descAr": "تركيب واجهة زجاجية مزدوجة الارتفاع بنظام مثبتات السبايدر للمباني التجارية في الرياض.",
+      "descEn": "Double-height commercial building facade executed with stainless steel spider glass fittings in Riyadh."
+    },
+    {
+      "id": "work-3",
+      "image": "/assets/portfolio/sliding-showroom.webp",
+      "categoryAr": "واجهات محلات",
+      "categoryEn": "Shopfronts",
+      "titleAr": "واجهة معرض بأبواب سحاب سكريت",
+      "titleEn": "Sliding Tempered Glass Showroom Front",
+      "descAr": "واجهة معرض مزودة بأبواب زجاجية سحاب ومفصلات ستانلس ستيل متينة.",
+      "descEn": "Showroom front equipped with sliding tempered glass doors and heavy-duty stainless steel hardware."
+    },
+    {
+      "id": "work-4",
+      "image": "/assets/portfolio/open-commercial-facade.webp",
+      "categoryAr": "واجهات مباني",
+      "categoryEn": "Building Facades",
+      "titleAr": "واجهة معرض مفتوح بزجاج سكريت",
+      "titleEn": "Open Commercial Tempered Facade",
+      "descAr": "تنفيذ واجهة زجاجية كاملة الارتفاع مع أبواب مزدوجة ومقابض ستانلس ستيل.",
+      "descEn": "Full-height tempered glass commercial facade with double swing doors and stainless steel handles."
+    },
+    {
+      "id": "work-5",
+      "image": "/assets/portfolio/aluminum-shopfront.webp",
+      "categoryAr": "مداخل وألمنيوم",
+      "categoryEn": "Aluminum & Doors",
+      "titleAr": "واجهة تجارية بإطارات ألمنيوم ملونة",
+      "titleEn": "Colored Aluminum-Framed Shopfront",
+      "descAr": "تركيب واجهة محل بأبواب زجاجية مزدوجة وإطارات ألمنيوم عالية الجودة.",
+      "descEn": "Commercial shopfront featuring double glass doors framed in custom-finished aluminum profiles."
+    },
+    {
+      "id": "work-6",
+      "image": "/assets/portfolio/black-aluminum-entrance.webp",
+      "categoryAr": "مداخل وألمنيوم",
+      "categoryEn": "Aluminum & Doors",
+      "titleAr": "مدخل تجاري بإطار ألمنيوم أسود وزجاج سكريت",
+      "titleEn": "Black Aluminum-Framed Commercial Entrance",
+      "descAr": "تنفيذ مدخل محل تجاري في الرياض بباب ألمنيوم أسود وألواح زجاج سكريت جانبية متناسقة.",
+      "descEn": "Commercial entrance in Riyadh built with a matte black aluminum door frame and matching tempered glass side panels."
+    },
+    {
+      "id": "work-7",
+      "image": "/assets/portfolio/black-frame-shower-partition.webp",
+      "categoryAr": "كبائن شاور",
+      "categoryEn": "Shower Enclosures",
+      "titleAr": "قاطع شاور زجاج سكريت بإطار أسود",
+      "titleEn": "Black-Framed Tempered Glass Shower Partition",
+      "descAr": "تركيب قاطع شاور ثابت من الزجاج السكريت بإطار أسود عصري وتشطيب دقيق في الرياض.",
+      "descEn": "Fixed tempered glass walk-in shower partition with a sleek matte black frame installed in Riyadh."
+    }
+  ]
+}
